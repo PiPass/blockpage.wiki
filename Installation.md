@@ -9,14 +9,18 @@ PiPass installation consists of running PiPass's setup script, then configuring 
 
 2. PiHole uses lighttpd as a webserver by default. As such, this installer will configure 404 redirects for it by default. Other web servers will need to configure this manually.
 
-For nginx, this is
+    <details><summary>nginx</summary>
 
-```
-        location / {
-                try_files $uri $uri/ =404;
-                error_page 404 =200 http://$host;
-        }
-```
+    Edit your nginx configuration for your pi's webserver to include:
+
+    ```
+    location / {
+        try_files $uri $uri/ =404;
+        error_page 404 =200 http://$host;
+    }
+    ```
+
+   </details>
 
 3. Execute ``cd ~/ && wget -O setup.php https://apps.roen.us/pipass/setup && sudo php setup.php`` to download the setup script and rename it.
 
