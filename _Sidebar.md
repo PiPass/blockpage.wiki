@@ -4,3 +4,4 @@
 + [Customization](https://github.com/roenw/PiPass/wiki/Installation:-Customization)
 + [Uninstalling](https://github.com/roenw/PiPass/wiki/Installation:-Uninstalling)
 + [Upgrading](https://github.com/roenw/PiPass/wiki/Installation:-Upgrading)
+### [FAQs](https://github.com/roenw/PiPass/wiki/FAQ)
