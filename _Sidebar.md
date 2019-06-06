@@ -1,6 +1,5 @@
 
 [Home](https://github.com/roenw/PiPass/wiki)
-***
 [Installation](https://github.com/roenw/PiPass/wiki/Installation)
 + [Customization](https://github.com/roenw/PiPass/wiki/Installation:-Customization)
 + [Uninstalling](https://github.com/roenw/PiPass/wiki/Installation:-Uninstalling)
