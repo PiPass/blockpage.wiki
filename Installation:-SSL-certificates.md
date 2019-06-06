@@ -1,16 +1,16 @@
-In order to make PiPass work properly you need an SSL cetrificate.
+In order to make PiPass work properly for HTTPS redirects you need an SSL cetrificate. Without performing this setup PiPass will not handle redirects for any HTTPS page.
 
-There are two ways to generate the SSL certificate for use on local network:
+There are two ways to generate the SSL certificate for use on your local network:
 * [creating self-signed certificate](https://github.com/roenw/PiPass/wiki/Installation%3A-SSL-certificates/_edit#creating-self-signed-certificate)
 * [creating CA and signing certificate the with it](https://github.com/roenw/PiPass/wiki/Installation%3A-SSL-certificates/_edit#creating-ca-and-signing-your-certificate)
 
-Creating self-signed SSL certificate is much simpler and faster than creating and using CA. However, if you choose to use self-signed certificate, you will need to accept "security risk" everytime before the PiPass blockpage is loaded.
+Creating a self-signed SSL certificate is much simpler and faster than creating and using a CA. However, if you choose to use a self-signed certificate, you will need to accept the "security risk" warning everytime before the PiPass blockpage is loaded.
 
-Creating CA and then using it to sign the certificate is more time consuming and a bit harder to perform. It also requires you to install the root certificate on all your devices (laptops, desktops, tablets, ...). But as a result you will get a trusted certificate that won't throw "security risk" alerts.
+Creating a CA and then using it to sign the certificate is more time consuming and a bit harder to perform. It also requires you to install the root certificate on all your devices (laptops, desktops, tablets, ...). But as a result you will get a trusted certificate that won't throw "security risk" alerts.
 
 # Creating self-signed certificate
 
-Following the steps below, you will create self-signed SSL certificate for your server. Please note that PiPass works well with self-signed certificate. However, you need to accept "security risk" everytime before the PiPass blockpage is loaded.
+Following the steps below, you will create a self-signed SSL certificate for your server. Please note that PiPass works well with self-signed certificate. However, you need to accept "security risk" everytime before the PiPass blockpage is loaded.
 
 First, create new folder in which you will store your certificate:
 
@@ -53,15 +53,15 @@ Now try visit a blocked page. If everything works well, you should be prompted t
 
 # Creating CA and signing your certificate
 
-Following the steps below, you will create CA which you will then use to sign your SSL certificate. That will result in having a trusted certificate and you will not need to accept "security risk" everytime before the blockpage is shown.
+Following the steps below, you will create a CA which you will then use to sign your SSL certificate. That will result in having a trusted certificate and you will not need to accept "security risk" everytime before the blockpage is shown.
 
 Most of the steps below are copied from [Brad Touesnard's](https://deliciousbrains.com/ssl-certificate-authority-for-local-https-development/) blog post on this topic.
 
-**Note:** Replace "pihole" in the commands below with whatever you domain name is.
+**Note:** Replace "pihole" in the commands below with whatever you domain name is, if you have one.
 
 ## Becoming a CA
 
-**Note:** Steps in this part of the instructions need not to be done on your server. You can do this on any Linux machine you want.
+**Note:** Steps in this part of the instructions do not need to be done on your server. You can do this on any Linux machine you want.
 
 First, generate the private key:
 
@@ -87,7 +87,7 @@ You need to add the root certificate (myCA.pem) to any laptops, desktops, tablet
 
 ## Creating CA-Signed Certificates
 
-**Note:** Steps in this part of the instructions need not to be done on your server. You can do this on any Linux machine you want.
+**Note:** Steps in this part of the instructions do not need to be done on your server. You can do this on any Linux machine you want.
 
 Now that you’re a CA on all of your devices, you can sign certificates for local sites that need HTTPS.
 
@@ -165,4 +165,4 @@ Restart lighttpd:
 
 `# systemctl restart lighttpd`
 
-Now try visit a blocked page. If everything works well, you sould be redirected to PiPass blockpage.
+Now try to visit a blocked page. If everything works well, you sould be redirected to PiPass blockpage.
