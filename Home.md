@@ -4,7 +4,9 @@ The wiki is currently being developed. Some of the pages have been created and h
 
 PiPass is a webpage which provides an interface to whitelist pages which are blocked by your PiHole blocklists. 
 
-This project is the result of [@roenw](https://github.com/roenw)'s work. 
+
+This project is the result of [@roenw](https://github.com/roenw)'s original work, with community support along the way. Community contributions by people like you keep this project alive.
+
 
 A full list of contributors can be found on the [Contributors Page](https://github.com/roenw/PiPass/graphs/contributors)
 
