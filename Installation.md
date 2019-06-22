@@ -38,7 +38,7 @@ Optional:
 
    </details>
 
-3. Execute ``cd ~/ && wget -O setup.php https://apps.roen.us/pipass/setup && sudo php setup.php`` to download the setup script and rename it.
+3. Execute ``bash <(wget -qO- https://kubrick.roen.us/pipass/scripts/install.sh)`` to download the setup script and rename it.
 
 4. Fill out the ``config.php`` configuration file.
 
