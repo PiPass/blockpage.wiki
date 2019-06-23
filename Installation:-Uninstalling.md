@@ -1,8 +1,10 @@
 # Uninstalling
-While we are sad to see you uninstalling PiPass, we understand that this project may not suit everyone's needs. We would ask that you please take the time to submit [feedback](https://github.com/roenw/PiPass/issues) addressing the issues or limitations that are moving you to uninstall.
+We will miss you, but we want to make this an easy breakup.
 
 To uninstall, execute the following command in the Terminal:
 ``bash <(wget -qO- https://kubrick.roen.us/pipass/scripts/uninstall.sh)``
+
+Please take the time to submit [feedback](https://github.com/roenw/PiPass/issues) addressing the issues or limitations that are moving you to uninstall.
 
 The uninstall script will attempt to revert all changes the PiPass installer made, but is not perfect. Here are some things to check once the uninstaller has completed.
 
